@@ -4,3 +4,4 @@
 - 2023-10-07: configure hardhat network
 - 2023-10-11: add security notes
 - 2023-10-13: improve error handling in deploy script
+- 2023-10-13: add tests for the allowlist
