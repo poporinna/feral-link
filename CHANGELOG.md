@@ -6,3 +6,4 @@
 - 2023-10-13: improve error handling in deploy script
 - 2023-10-13: add tests for the allowlist
 - 2023-10-16: add pinata upload helper
+- 2023-10-16: reduce contract size
