@@ -7,3 +7,4 @@
 - 2023-10-13: add tests for the allowlist
 - 2023-10-16: add pinata upload helper
 - 2023-10-16: reduce contract size
+- 2023-10-19: add initial project scaffold
