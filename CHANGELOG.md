@@ -10,3 +10,4 @@
 - 2023-10-19: add initial project scaffold
 - 2023-10-19: fix royalty calculation
 - 2023-10-20: add .env.example
+- 2023-10-20: add opensea metadata fields
