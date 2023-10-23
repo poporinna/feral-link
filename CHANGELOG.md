@@ -12,3 +12,4 @@
 - 2023-10-20: add .env.example
 - 2023-10-20: add opensea metadata fields
 - 2023-10-23: add tests for the allowlist
+- 2023-10-23: reduce contract size
