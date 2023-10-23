@@ -11,3 +11,4 @@
 - 2023-10-19: fix royalty calculation
 - 2023-10-20: add .env.example
 - 2023-10-20: add opensea metadata fields
+- 2023-10-23: add tests for the allowlist
