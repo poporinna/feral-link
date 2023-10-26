@@ -13,3 +13,4 @@
 - 2023-10-20: add opensea metadata fields
 - 2023-10-23: add tests for the allowlist
 - 2023-10-23: reduce contract size
+- 2023-10-26: bump dependency versions
