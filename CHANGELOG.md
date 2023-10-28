@@ -14,3 +14,4 @@
 - 2023-10-23: add tests for the allowlist
 - 2023-10-23: reduce contract size
 - 2023-10-26: bump dependency versions
+- 2023-10-28: style landing page
