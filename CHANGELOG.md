@@ -18,3 +18,4 @@
 - 2023-10-29: add tests for the allowlist
 - 2023-11-17: refactor contract for gas efficiency
 - 2023-11-17: refactor contract for gas efficiency
+- 2023-11-17: tweak gas limits in config
