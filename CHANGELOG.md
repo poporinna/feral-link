@@ -16,3 +16,4 @@
 - 2023-10-26: bump dependency versions
 - 2023-10-28: style landing page
 - 2023-10-29: add tests for the allowlist
+- 2023-11-17: refactor contract for gas efficiency
