@@ -19,3 +19,4 @@
 - 2023-11-17: refactor contract for gas efficiency
 - 2023-11-17: refactor contract for gas efficiency
 - 2023-11-17: tweak gas limits in config
+- 2023-11-19: add initial project scaffold
