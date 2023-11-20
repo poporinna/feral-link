@@ -22,3 +22,4 @@
 - 2023-11-19: add initial project scaffold
 - 2023-11-19: add tests for the allowlist
 - 2023-11-19: add events for tracking
+- 2023-11-20: add opensea metadata fields
