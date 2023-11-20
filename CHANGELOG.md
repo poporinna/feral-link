@@ -23,3 +23,4 @@
 - 2023-11-19: add tests for the allowlist
 - 2023-11-19: add events for tracking
 - 2023-11-20: add opensea metadata fields
+- 2023-11-20: fix mint logic edge case
