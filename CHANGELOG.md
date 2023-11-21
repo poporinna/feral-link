@@ -24,3 +24,4 @@
 - 2023-11-19: add events for tracking
 - 2023-11-20: add opensea metadata fields
 - 2023-11-20: fix mint logic edge case
+- 2023-11-21: add collection config
