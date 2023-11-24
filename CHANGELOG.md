@@ -26,3 +26,4 @@
 - 2023-11-20: fix mint logic edge case
 - 2023-11-21: add collection config
 - 2023-11-21: add whitelist merkle verification
+- 2023-11-24: wire up wallet connect
