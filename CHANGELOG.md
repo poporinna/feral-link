@@ -27,3 +27,4 @@
 - 2023-11-21: add collection config
 - 2023-11-21: add whitelist merkle verification
 - 2023-11-24: wire up wallet connect
+- 2023-12-18: bump dependency versions
