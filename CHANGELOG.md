@@ -29,3 +29,4 @@
 - 2023-11-24: wire up wallet connect
 - 2023-12-18: bump dependency versions
 - 2023-12-18: update license headers
+- 2023-12-20: add events for tracking
