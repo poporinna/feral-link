@@ -32,3 +32,4 @@
 - 2023-12-20: add events for tracking
 - 2023-12-26: add collection config
 - 2023-12-26: fix nonce handling in mint
+- 2023-12-26: configure hardhat network
