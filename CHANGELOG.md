@@ -30,3 +30,4 @@
 - 2023-12-18: bump dependency versions
 - 2023-12-18: update license headers
 - 2023-12-20: add events for tracking
+- 2023-12-26: add collection config
