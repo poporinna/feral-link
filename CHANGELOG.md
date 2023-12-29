@@ -33,3 +33,4 @@
 - 2023-12-26: add collection config
 - 2023-12-26: fix nonce handling in mint
 - 2023-12-26: configure hardhat network
+- 2023-12-29: refactor contract for gas efficiency
