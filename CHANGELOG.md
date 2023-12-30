@@ -36,3 +36,4 @@
 - 2023-12-29: refactor contract for gas efficiency
 - 2023-12-29: document deployment steps
 - 2023-12-30: bump dependency versions
+- 2023-12-30: fix mint logic edge case
