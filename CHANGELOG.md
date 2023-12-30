@@ -37,3 +37,4 @@
 - 2023-12-29: document deployment steps
 - 2023-12-30: bump dependency versions
 - 2023-12-30: fix mint logic edge case
+- 2023-12-30: add whitelist merkle verification
