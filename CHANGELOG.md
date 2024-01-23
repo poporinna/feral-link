@@ -38,3 +38,4 @@
 - 2023-12-30: bump dependency versions
 - 2023-12-30: fix mint logic edge case
 - 2023-12-30: add whitelist merkle verification
+- 2024-01-23: add .env.example
