@@ -40,3 +40,4 @@
 - 2023-12-30: add whitelist merkle verification
 - 2024-01-23: add .env.example
 - 2024-01-27: configure hardhat network
+- 2024-01-29: add frontend skeleton
