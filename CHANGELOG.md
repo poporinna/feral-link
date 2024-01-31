@@ -42,3 +42,4 @@
 - 2024-01-27: configure hardhat network
 - 2024-01-29: add frontend skeleton
 - 2024-01-29: reduce contract size
+- 2024-01-31: document deployment steps
