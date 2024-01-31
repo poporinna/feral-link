@@ -43,3 +43,4 @@
 - 2024-01-29: add frontend skeleton
 - 2024-01-29: reduce contract size
 - 2024-01-31: document deployment steps
+- 2024-01-31: fix royalty calculation
