@@ -46,3 +46,4 @@
 - 2024-01-31: fix royalty calculation
 - 2024-01-31: add collection config
 - 2024-02-04: improve error handling in deploy script
+- 2024-02-04: bump dependency versions
