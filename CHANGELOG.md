@@ -45,3 +45,4 @@
 - 2024-01-31: document deployment steps
 - 2024-01-31: fix royalty calculation
 - 2024-01-31: add collection config
+- 2024-02-04: improve error handling in deploy script
