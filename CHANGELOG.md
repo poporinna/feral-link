@@ -51,3 +51,4 @@
 - 2024-02-06: improve error handling in deploy script
 - 2024-02-06: document deployment steps
 - 2024-02-07: add metadata generation script
+- 2024-02-07: refactor contract for gas efficiency
