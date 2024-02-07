@@ -50,3 +50,4 @@
 - 2024-02-04: clean up unused imports
 - 2024-02-06: improve error handling in deploy script
 - 2024-02-06: document deployment steps
+- 2024-02-07: add metadata generation script
