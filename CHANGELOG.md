@@ -52,3 +52,4 @@
 - 2024-02-06: document deployment steps
 - 2024-02-07: add metadata generation script
 - 2024-02-07: refactor contract for gas efficiency
+- 2024-02-13: update contract compiler
