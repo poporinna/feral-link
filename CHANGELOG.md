@@ -53,3 +53,4 @@
 - 2024-02-07: add metadata generation script
 - 2024-02-07: refactor contract for gas efficiency
 - 2024-02-13: update contract compiler
+- 2024-02-16: refactor contract for gas efficiency
