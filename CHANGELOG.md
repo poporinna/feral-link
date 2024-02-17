@@ -55,3 +55,4 @@
 - 2024-02-13: update contract compiler
 - 2024-02-16: refactor contract for gas efficiency
 - 2024-02-16: style landing page
+- 2024-02-17: add collection config
