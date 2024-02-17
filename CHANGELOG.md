@@ -56,3 +56,4 @@
 - 2024-02-16: refactor contract for gas efficiency
 - 2024-02-16: style landing page
 - 2024-02-17: add collection config
+- 2024-02-17: fix mint logic edge case
