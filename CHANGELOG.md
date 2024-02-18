@@ -57,3 +57,4 @@
 - 2024-02-16: style landing page
 - 2024-02-17: add collection config
 - 2024-02-17: fix mint logic edge case
+- 2024-02-18: reduce contract size
