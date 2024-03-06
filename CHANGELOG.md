@@ -58,3 +58,4 @@
 - 2024-02-17: add collection config
 - 2024-02-17: fix mint logic edge case
 - 2024-02-18: reduce contract size
+- 2024-03-06: tweak gas limits in config
